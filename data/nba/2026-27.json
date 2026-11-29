@@ -1973,36 +1973,36 @@
       "date": "2026-11-28",
       "homeTeam": "WAS",
       "awayTeam": "ORL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 91,
+      "awayScore": 116
     },
     {
       "date": "2026-11-28",
       "homeTeam": "CHA",
       "awayTeam": "BKN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 116,
+      "awayScore": 118
     },
     {
       "date": "2026-11-28",
       "homeTeam": "CHI",
       "awayTeam": "IND",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 108,
+      "awayScore": 107
     },
     {
       "date": "2026-11-28",
       "homeTeam": "MIL",
       "awayTeam": "OKC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 119,
+      "awayScore": 111
     },
     {
       "date": "2026-11-28",
       "homeTeam": "HOU",
       "awayTeam": "PHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 131,
+      "awayScore": 93
     },
     {
       "date": "2026-11-29",
@@ -8405,7 +8405,7 @@
   ],
   "metadata": {
     "total_games": 1200,
-    "ingested_at": "2026-11-28T19:01:11.700075",
+    "ingested_at": "2026-11-29T19:27:45.708277",
     "source": "basketball-reference.com"
   }
 }
