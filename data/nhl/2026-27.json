@@ -2995,15 +2995,15 @@
       "date": "2026-11-29",
       "homeTeam": "BOS",
       "awayTeam": "VAN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 3
     },
     {
       "date": "2026-11-29",
       "homeTeam": "CHI",
       "awayTeam": "MIN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "date": "2026-11-30",
@@ -9413,6 +9413,6 @@
   ],
   "metadata": {
     "total_games": 1344,
-    "ingested_at": "2026-11-29T19:27:57.933374"
+    "ingested_at": "2026-12-01T00:11:30.059885"
   }
 }
