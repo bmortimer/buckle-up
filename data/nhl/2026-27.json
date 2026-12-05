@@ -3219,29 +3219,29 @@
       "date": "2026-12-04",
       "homeTeam": "ANA",
       "awayTeam": "SEA",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 7,
+      "awayScore": 4
     },
     {
       "date": "2026-12-04",
       "homeTeam": "NYI",
       "awayTeam": "SJS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "date": "2026-12-04",
       "homeTeam": "STL",
       "awayTeam": "CHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "date": "2026-12-04",
       "homeTeam": "VAN",
       "awayTeam": "BUF",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 6
     },
     {
       "date": "2026-12-05",
@@ -9413,6 +9413,6 @@
   ],
   "metadata": {
     "total_games": 1344,
-    "ingested_at": "2026-12-04T19:49:25.483010"
+    "ingested_at": "2026-12-05T19:26:19.441412"
   }
 }
