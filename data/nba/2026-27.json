@@ -2306,6 +2306,20 @@
       "awayScore": 129
     },
     {
+      "date": "2026-12-05",
+      "homeTeam": "DET",
+      "awayTeam": "BOS",
+      "homeScore": 103,
+      "awayScore": 117
+    },
+    {
+      "date": "2026-12-05",
+      "homeTeam": "POR",
+      "awayTeam": "MEM",
+      "homeScore": 88,
+      "awayScore": 102
+    },
+    {
       "date": "2026-12-12",
       "homeTeam": "MEM",
       "awayTeam": "MIL",
@@ -8432,8 +8446,8 @@
     }
   ],
   "metadata": {
-    "total_games": 1204,
-    "ingested_at": "2026-12-05T19:26:07.342460",
+    "total_games": 1206,
+    "ingested_at": "2026-12-06T19:26:21.621560",
     "source": "basketball-reference.com"
   }
 }
