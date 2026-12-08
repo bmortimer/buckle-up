@@ -2369,6 +2369,34 @@
       "awayScore": 102
     },
     {
+      "date": "2026-12-07",
+      "homeTeam": "IND",
+      "awayTeam": "MIA",
+      "homeScore": 138,
+      "awayScore": 110
+    },
+    {
+      "date": "2026-12-07",
+      "homeTeam": "TOR",
+      "awayTeam": "CHA",
+      "homeScore": 117,
+      "awayScore": 111
+    },
+    {
+      "date": "2026-12-07",
+      "homeTeam": "CHI",
+      "awayTeam": "BKN",
+      "homeScore": 91,
+      "awayScore": 118
+    },
+    {
+      "date": "2026-12-07",
+      "homeTeam": "NOP",
+      "awayTeam": "GSW",
+      "homeScore": 119,
+      "awayScore": 120
+    },
+    {
       "date": "2026-12-12",
       "homeTeam": "MEM",
       "awayTeam": "MIL",
@@ -8495,8 +8523,8 @@
     }
   ],
   "metadata": {
-    "total_games": 1213,
-    "ingested_at": "2026-12-08T00:38:49.394434",
+    "total_games": 1217,
+    "ingested_at": "2026-12-08T22:30:39.286550",
     "source": "basketball-reference.com"
   }
 }
