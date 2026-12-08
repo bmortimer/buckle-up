@@ -27,22 +27,22 @@
       "date": "2026-12-06",
       "homeTeam": "OTT",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "date": "2026-12-06",
       "homeTeam": "NYS",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "date": "2026-12-06",
       "homeTeam": "VGS",
       "awayTeam": "DET",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 5,
+      "awayScore": 4
     },
     {
       "date": "2026-12-08",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-06T19:26:46.988519"
+    "ingested_at": "2026-12-08T00:39:14.777994"
   }
 }

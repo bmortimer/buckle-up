@@ -2320,6 +2320,55 @@
       "awayScore": 102
     },
     {
+      "date": "2026-12-06",
+      "homeTeam": "HOU",
+      "awayTeam": "PHX",
+      "homeScore": 121,
+      "awayScore": 110
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "UTA",
+      "awayTeam": "MIL",
+      "homeScore": 136,
+      "awayScore": 109
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "CLE",
+      "awayTeam": "ORL",
+      "homeScore": 105,
+      "awayScore": 118
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "NYK",
+      "awayTeam": "WAS",
+      "homeScore": 112,
+      "awayScore": 115
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "MIN",
+      "awayTeam": "LAC",
+      "homeScore": 105,
+      "awayScore": 104
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "OKC",
+      "awayTeam": "LAL",
+      "homeScore": 113,
+      "awayScore": 117
+    },
+    {
+      "date": "2026-12-06",
+      "homeTeam": "DEN",
+      "awayTeam": "SAC",
+      "homeScore": 115,
+      "awayScore": 102
+    },
+    {
       "date": "2026-12-12",
       "homeTeam": "MEM",
       "awayTeam": "MIL",
@@ -8446,8 +8495,8 @@
     }
   ],
   "metadata": {
-    "total_games": 1206,
-    "ingested_at": "2026-12-06T19:26:21.621560",
+    "total_games": 1213,
+    "ingested_at": "2026-12-08T00:38:49.394434",
     "source": "basketball-reference.com"
   }
 }
