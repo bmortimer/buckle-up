@@ -48,8 +48,8 @@
       "date": "2026-12-08",
       "homeTeam": "TOR",
       "awayTeam": "HAM",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 10,
+      "awayScore": 2
     },
     {
       "date": "2026-12-09",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-08T00:39:14.777994"
+    "ingested_at": "2026-12-10T01:37:23.742184"
   }
 }

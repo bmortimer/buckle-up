@@ -2397,6 +2397,20 @@
       "awayScore": 120
     },
     {
+      "date": "2026-12-08",
+      "homeTeam": "ATL",
+      "awayTeam": "BOS",
+      "homeScore": 97,
+      "awayScore": 111
+    },
+    {
+      "date": "2026-12-08",
+      "homeTeam": "MEM",
+      "awayTeam": "SAS",
+      "homeScore": 91,
+      "awayScore": 109
+    },
+    {
       "date": "2026-12-12",
       "homeTeam": "MEM",
       "awayTeam": "MIL",
@@ -8523,8 +8537,8 @@
     }
   ],
   "metadata": {
-    "total_games": 1217,
-    "ingested_at": "2026-12-08T22:30:39.286550",
+    "total_games": 1219,
+    "ingested_at": "2026-12-10T01:36:58.338324",
     "source": "basketball-reference.com"
   }
 }
