@@ -3471,22 +3471,22 @@
       "date": "2026-12-09",
       "homeTeam": "DAL",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "date": "2026-12-09",
       "homeTeam": "LAK",
       "awayTeam": "SJS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 6,
+      "awayScore": 3
     },
     {
       "date": "2026-12-09",
       "homeTeam": "NJD",
       "awayTeam": "DET",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 7,
+      "awayScore": 1
     },
     {
       "date": "2026-12-10",
@@ -9413,6 +9413,6 @@
   ],
   "metadata": {
     "total_games": 1344,
-    "ingested_at": "2026-12-10T01:37:10.314546"
+    "ingested_at": "2026-12-11T04:33:23.474516"
   }
 }
