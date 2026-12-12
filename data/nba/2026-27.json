@@ -2411,6 +2411,97 @@
       "awayScore": 109
     },
     {
+      "date": "2026-12-10",
+      "homeTeam": "CHA",
+      "awayTeam": "NYK",
+      "homeScore": 103,
+      "awayScore": 114
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "ORL",
+      "awayTeam": "CHI",
+      "homeScore": 101,
+      "awayScore": 106
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "PHI",
+      "awayTeam": "DET",
+      "homeScore": 93,
+      "awayScore": 110
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "WAS",
+      "awayTeam": "IND",
+      "homeScore": 106,
+      "awayScore": 105
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "BKN",
+      "awayTeam": "NOP",
+      "homeScore": 121,
+      "awayScore": 116
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "MIA",
+      "awayTeam": "CLE",
+      "homeScore": 139,
+      "awayScore": 89
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "DAL",
+      "awayTeam": "POR",
+      "homeScore": 129,
+      "awayScore": 95
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "MIL",
+      "awayTeam": "TOR",
+      "homeScore": 119,
+      "awayScore": 130
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "PHX",
+      "awayTeam": "OKC",
+      "homeScore": 104,
+      "awayScore": 123
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "GSW",
+      "awayTeam": "DEN",
+      "homeScore": 142,
+      "awayScore": 117
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "LAL",
+      "awayTeam": "UTA",
+      "homeScore": 119,
+      "awayScore": 120
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "SAC",
+      "awayTeam": "MIN",
+      "homeScore": 109,
+      "awayScore": 106
+    },
+    {
+      "date": "2026-12-10",
+      "homeTeam": "LAC",
+      "awayTeam": "HOU",
+      "homeScore": 113,
+      "awayScore": 127
+    },
+    {
       "date": "2026-12-12",
       "homeTeam": "MEM",
       "awayTeam": "MIL",
@@ -8537,8 +8628,8 @@
     }
   ],
   "metadata": {
-    "total_games": 1219,
-    "ingested_at": "2026-12-10T01:36:58.338324",
+    "total_games": 1232,
+    "ingested_at": "2026-12-12T04:23:28.552888",
     "source": "basketball-reference.com"
   }
 }

@@ -69,8 +69,8 @@
       "date": "2026-12-10",
       "homeTeam": "VGS",
       "awayTeam": "MIN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "date": "2026-12-12",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-11T04:33:36.741548"
+    "ingested_at": "2026-12-12T04:23:53.958840"
   }
 }
