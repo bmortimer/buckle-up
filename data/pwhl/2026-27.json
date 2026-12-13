@@ -74,15 +74,8 @@
     },
     {
       "date": "2026-12-12",
-      "homeTeam": "DET",
-      "awayTeam": "NYS",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-12",
-      "homeTeam": "MTL",
-      "awayTeam": "SJS",
+      "homeTeam": "VAN",
+      "awayTeam": "VGS",
       "homeScore": null,
       "awayScore": null
     },
@@ -90,15 +83,22 @@
       "date": "2026-12-12",
       "homeTeam": "TOR",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "date": "2026-12-12",
-      "homeTeam": "VAN",
-      "awayTeam": "VGS",
-      "homeScore": null,
-      "awayScore": null
+      "homeTeam": "DET",
+      "awayTeam": "NYS",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "date": "2026-12-12",
+      "homeTeam": "MTL",
+      "awayTeam": "SJS",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "date": "2026-12-13",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-12T04:23:53.958840"
+    "ingested_at": "2026-12-13T03:04:54.742416"
   }
 }
