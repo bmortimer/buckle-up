@@ -3688,29 +3688,29 @@
       "date": "2026-12-13",
       "homeTeam": "CAR",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "date": "2026-12-13",
       "homeTeam": "NYR",
       "awayTeam": "CBJ",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "date": "2026-12-13",
       "homeTeam": "STL",
       "awayTeam": "TBL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 7
     },
     {
       "date": "2026-12-13",
       "homeTeam": "TOR",
       "awayTeam": "ANA",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 4
     },
     {
       "date": "2026-12-14",
@@ -9413,6 +9413,6 @@
   ],
   "metadata": {
     "total_games": 1344,
-    "ingested_at": "2026-12-14T02:34:05.637775"
+    "ingested_at": "2026-12-15T08:49:12.030289"
   }
 }
