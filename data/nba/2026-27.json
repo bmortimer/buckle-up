@@ -2603,78 +2603,78 @@
       "date": "2026-12-14",
       "homeTeam": "CHA",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 110,
+      "awayScore": 99
     },
     {
       "date": "2026-12-14",
       "homeTeam": "DET",
       "awayTeam": "BKN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 106,
+      "awayScore": 108
     },
     {
       "date": "2026-12-14",
       "homeTeam": "ORL",
       "awayTeam": "PHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 133,
+      "awayScore": 101
     },
     {
       "date": "2026-12-14",
       "homeTeam": "BOS",
       "awayTeam": "WAS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 134,
+      "awayScore": 103
     },
     {
       "date": "2026-12-14",
       "homeTeam": "CHI",
       "awayTeam": "MIA",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 120,
+      "awayScore": 125
     },
     {
       "date": "2026-12-14",
       "homeTeam": "DAL",
       "awayTeam": "MIL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 119,
+      "awayScore": 104
     },
     {
       "date": "2026-12-14",
       "homeTeam": "MEM",
       "awayTeam": "GSW",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 135,
+      "awayScore": 129
     },
     {
       "date": "2026-12-14",
       "homeTeam": "HOU",
       "awayTeam": "NYK",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 107,
+      "awayScore": 113
     },
     {
       "date": "2026-12-14",
       "homeTeam": "PHX",
       "awayTeam": "ATL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 124,
+      "awayScore": 106
     },
     {
       "date": "2026-12-14",
       "homeTeam": "UTA",
       "awayTeam": "MIN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 115,
+      "awayScore": 119
     },
     {
       "date": "2026-12-14",
       "homeTeam": "LAL",
       "awayTeam": "NOP",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 111,
+      "awayScore": 103
     },
     {
       "date": "2026-12-15",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-15T08:49:00.160740",
+    "ingested_at": "2026-12-16T05:07:31.852572",
     "source": "basketball-reference.com"
   }
 }
