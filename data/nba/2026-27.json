@@ -2680,15 +2680,15 @@
       "date": "2026-12-15",
       "homeTeam": "CLE",
       "awayTeam": "SAS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 113,
+      "awayScore": 117
     },
     {
       "date": "2026-12-15",
       "homeTeam": "POR",
       "awayTeam": "DEN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 111,
+      "awayScore": 120
     },
     {
       "date": "2026-12-16",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-16T05:07:31.852572",
+    "ingested_at": "2026-12-16T20:22:20.447385",
     "source": "basketball-reference.com"
   }
 }
