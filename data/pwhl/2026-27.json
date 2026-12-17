@@ -125,8 +125,8 @@
       "date": "2026-12-16",
       "homeTeam": "BOS",
       "awayTeam": "MTL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "date": "2026-12-17",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-16T05:07:57.160511"
+    "ingested_at": "2026-12-17T17:17:09.531086"
   }
 }
