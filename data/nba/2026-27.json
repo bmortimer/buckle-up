@@ -2785,22 +2785,22 @@
       "date": "2026-12-17",
       "homeTeam": "IND",
       "awayTeam": "POR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 100,
+      "awayScore": 108
     },
     {
       "date": "2026-12-17",
       "homeTeam": "PHI",
       "awayTeam": "DAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 111,
+      "awayScore": 108
     },
     {
       "date": "2026-12-17",
       "homeTeam": "DEN",
       "awayTeam": "ATL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 115,
+      "awayScore": 122
     },
     {
       "date": "2026-12-18",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-17T17:16:44.155057",
+    "ingested_at": "2026-12-18T16:51:58.281149",
     "source": "basketball-reference.com"
   }
 }
