@@ -2806,85 +2806,85 @@
       "date": "2026-12-18",
       "homeTeam": "CHA",
       "awayTeam": "OKC",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-18",
-      "homeTeam": "MIA",
-      "awayTeam": "LAC",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-18",
-      "homeTeam": "WAS",
-      "awayTeam": "NYK",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-18",
-      "homeTeam": "BOS",
-      "awayTeam": "UTA",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-18",
-      "homeTeam": "BKN",
-      "awayTeam": "ORL",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "date": "2026-12-18",
-      "homeTeam": "DET",
-      "awayTeam": "CLE",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 121,
+      "awayScore": 109
     },
     {
       "date": "2026-12-18",
       "homeTeam": "TOR",
       "awayTeam": "GSW",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 115,
+      "awayScore": 112
+    },
+    {
+      "date": "2026-12-18",
+      "homeTeam": "WAS",
+      "awayTeam": "NYK",
+      "homeScore": 108,
+      "awayScore": 105
+    },
+    {
+      "date": "2026-12-18",
+      "homeTeam": "BOS",
+      "awayTeam": "UTA",
+      "homeScore": 144,
+      "awayScore": 129
+    },
+    {
+      "date": "2026-12-18",
+      "homeTeam": "BKN",
+      "awayTeam": "ORL",
+      "homeScore": 97,
+      "awayScore": 101
+    },
+    {
+      "date": "2026-12-18",
+      "homeTeam": "DET",
+      "awayTeam": "CLE",
+      "homeScore": 118,
+      "awayScore": 109
     },
     {
       "date": "2026-12-18",
       "homeTeam": "MEM",
       "awayTeam": "HOU",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 104,
+      "awayScore": 131
+    },
+    {
+      "date": "2026-12-18",
+      "homeTeam": "MIA",
+      "awayTeam": "LAC",
+      "homeScore": 117,
+      "awayScore": 106
     },
     {
       "date": "2026-12-18",
       "homeTeam": "MIL",
       "awayTeam": "PHX",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 113,
+      "awayScore": 119
     },
     {
       "date": "2026-12-18",
       "homeTeam": "MIN",
       "awayTeam": "LAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 116,
+      "awayScore": 131
     },
     {
       "date": "2026-12-18",
       "homeTeam": "NOP",
       "awayTeam": "SAC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 112,
+      "awayScore": 123
     },
     {
       "date": "2026-12-18",
       "homeTeam": "SAS",
       "awayTeam": "CHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 107,
+      "awayScore": 111
     },
     {
       "date": "2026-12-19",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-18T16:51:58.281149",
+    "ingested_at": "2026-12-19T15:58:27.845589",
     "source": "basketball-reference.com"
   }
 }
