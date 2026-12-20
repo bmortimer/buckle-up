@@ -146,15 +146,15 @@
       "date": "2026-12-19",
       "homeTeam": "DET",
       "awayTeam": "VAN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "date": "2026-12-19",
       "homeTeam": "NYS",
       "awayTeam": "OTT",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "date": "2026-12-20",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-18T16:52:23.583307"
+    "ingested_at": "2026-12-20T16:16:19.571584"
   }
 }

@@ -2890,29 +2890,29 @@
       "date": "2026-12-19",
       "homeTeam": "CHA",
       "awayTeam": "POR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 108,
+      "awayScore": 119
     },
     {
       "date": "2026-12-19",
       "homeTeam": "ATL",
       "awayTeam": "ORL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 99,
+      "awayScore": 91
     },
     {
       "date": "2026-12-19",
       "homeTeam": "DAL",
       "awayTeam": "CHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 128,
+      "awayScore": 107
     },
     {
       "date": "2026-12-19",
       "homeTeam": "DEN",
       "awayTeam": "LAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 106,
+      "awayScore": 114
     },
     {
       "date": "2026-12-20",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-19T15:58:27.845589",
+    "ingested_at": "2026-12-20T16:15:54.439226",
     "source": "basketball-reference.com"
   }
 }
