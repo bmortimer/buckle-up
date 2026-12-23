@@ -3058,22 +3058,22 @@
       "date": "2026-12-22",
       "homeTeam": "WAS",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 109,
+      "awayScore": 102
     },
     {
       "date": "2026-12-22",
       "homeTeam": "OKC",
       "awayTeam": "DET",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 117,
+      "awayScore": 127
     },
     {
       "date": "2026-12-22",
       "homeTeam": "GSW",
       "awayTeam": "DAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 118,
+      "awayScore": 128
     },
     {
       "date": "2026-12-23",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-22T18:05:16.546510",
+    "ingested_at": "2026-12-23T18:01:28.173347",
     "source": "basketball-reference.com"
   }
 }
