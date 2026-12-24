@@ -195,15 +195,15 @@
       "date": "2026-12-23",
       "homeTeam": "OTT",
       "awayTeam": "DET",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 3
     },
     {
       "date": "2026-12-23",
       "homeTeam": "SEA",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 5,
+      "awayScore": 0
     },
     {
       "date": "2026-12-26",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-23T18:01:53.381542"
+    "ingested_at": "2026-12-24T17:52:28.032143"
   }
 }
