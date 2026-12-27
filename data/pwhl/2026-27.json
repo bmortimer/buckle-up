@@ -209,22 +209,22 @@
       "date": "2026-12-26",
       "homeTeam": "MTL",
       "awayTeam": "OTT",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "date": "2026-12-26",
       "homeTeam": "HAM",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "date": "2026-12-26",
       "homeTeam": "VGS",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "date": "2026-12-27",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-24T17:52:28.032143"
+    "ingested_at": "2026-12-27T17:28:26.951987"
   }
 }
