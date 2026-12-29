@@ -244,8 +244,8 @@
       "date": "2026-12-28",
       "homeTeam": "DET",
       "awayTeam": "TOR",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 3
     },
     {
       "date": "2026-12-29",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-28T21:37:47.410562"
+    "ingested_at": "2026-12-29T18:59:25.054415"
   }
 }

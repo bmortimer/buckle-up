@@ -3359,29 +3359,29 @@
       "date": "2026-12-28",
       "homeTeam": "TOR",
       "awayTeam": "NOP",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 108,
+      "awayScore": 95
     },
     {
       "date": "2026-12-28",
       "homeTeam": "BOS",
       "awayTeam": "CLE",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 134,
+      "awayScore": 120
     },
     {
       "date": "2026-12-28",
       "homeTeam": "PHX",
       "awayTeam": "GSW",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 110,
+      "awayScore": 107
     },
     {
       "date": "2026-12-28",
       "homeTeam": "DEN",
       "awayTeam": "MIN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 101,
+      "awayScore": 113
     },
     {
       "date": "2026-12-29",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-28T21:37:22.266861",
+    "ingested_at": "2026-12-29T18:58:59.452639",
     "source": "basketball-reference.com"
   }
 }
