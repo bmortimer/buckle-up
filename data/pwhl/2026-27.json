@@ -251,15 +251,15 @@
       "date": "2026-12-29",
       "homeTeam": "MTL",
       "awayTeam": "HAM",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "date": "2026-12-29",
       "homeTeam": "VGS",
       "awayTeam": "NYS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "date": "2026-12-30",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-29T18:59:25.054415"
+    "ingested_at": "2026-12-30T23:21:35.606998"
   }
 }
