@@ -265,8 +265,8 @@
       "date": "2026-12-30",
       "homeTeam": "SJS",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "date": "2026-12-31",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-30T23:21:35.606998"
+    "ingested_at": "2026-12-31T18:55:54.809865"
   }
 }
