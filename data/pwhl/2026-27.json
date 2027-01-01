@@ -272,15 +272,15 @@
       "date": "2026-12-31",
       "homeTeam": "SEA",
       "awayTeam": "NYS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 6,
+      "awayScore": 2
     },
     {
       "date": "2026-12-31",
       "homeTeam": "MIN",
       "awayTeam": "HAM",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "date": "2027-01-02",
@@ -1265,6 +1265,6 @@
   ],
   "metadata": {
     "total_games": 180,
-    "ingested_at": "2026-12-31T18:55:54.809865"
+    "ingested_at": "2027-01-01T18:58:01.574505"
   }
 }

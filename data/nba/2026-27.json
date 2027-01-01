@@ -3492,64 +3492,64 @@
       "date": "2026-12-31",
       "homeTeam": "CHA",
       "awayTeam": "SAS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 93,
+      "awayScore": 115
     },
     {
       "date": "2026-12-31",
       "homeTeam": "ATL",
       "awayTeam": "MIL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 128,
+      "awayScore": 111
     },
     {
       "date": "2026-12-31",
       "homeTeam": "CLE",
       "awayTeam": "LAC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 135,
+      "awayScore": 123
     },
     {
       "date": "2026-12-31",
       "homeTeam": "IND",
       "awayTeam": "ORL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 110,
+      "awayScore": 135
     },
     {
       "date": "2026-12-31",
       "homeTeam": "MIN",
       "awayTeam": "DEN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 114,
+      "awayScore": 123
     },
     {
       "date": "2026-12-31",
       "homeTeam": "SAC",
       "awayTeam": "BKN",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 105,
+      "awayScore": 129
     },
     {
       "date": "2026-12-31",
       "homeTeam": "NOP",
       "awayTeam": "LAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 111,
+      "awayScore": 116
     },
     {
       "date": "2026-12-31",
       "homeTeam": "OKC",
       "awayTeam": "MIA",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 114,
+      "awayScore": 109
     },
     {
       "date": "2026-12-31",
       "homeTeam": "PHX",
       "awayTeam": "NYK",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 121,
+      "awayScore": 102
     },
     {
       "date": "2027-01-01",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2026-12-31T18:55:29.545535",
+    "ingested_at": "2027-01-01T18:57:36.017829",
     "source": "basketball-reference.com"
   }
 }
