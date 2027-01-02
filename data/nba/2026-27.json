@@ -3555,43 +3555,43 @@
       "date": "2027-01-01",
       "homeTeam": "WAS",
       "awayTeam": "SAS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 101,
+      "awayScore": 120
     },
     {
       "date": "2027-01-01",
       "homeTeam": "DET",
       "awayTeam": "ORL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 119,
+      "awayScore": 104
     },
     {
       "date": "2027-01-01",
       "homeTeam": "TOR",
       "awayTeam": "LAC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 130,
+      "awayScore": 95
     },
     {
       "date": "2027-01-01",
       "homeTeam": "MIL",
       "awayTeam": "PHI",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 101,
+      "awayScore": 113
     },
     {
       "date": "2027-01-01",
       "homeTeam": "HOU",
       "awayTeam": "DAL",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 104,
+      "awayScore": 114
     },
     {
       "date": "2027-01-01",
       "homeTeam": "UTA",
       "awayTeam": "BOS",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 107,
+      "awayScore": 121
     },
     {
       "date": "2027-01-02",
@@ -8629,7 +8629,7 @@
   ],
   "metadata": {
     "total_games": 1232,
-    "ingested_at": "2027-01-01T18:57:36.017829",
+    "ingested_at": "2027-01-02T17:29:14.439646",
     "source": "basketball-reference.com"
   }
 }
